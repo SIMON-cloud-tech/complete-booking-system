@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Booking System</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ===== Top Bar with Admin Access ===== -->
+  <header class="topbar">
+    <h2>Online Booking</h2>
+    <button id="access-dashboard" title="Admin Access">⚙️</button>
+  </header>
+
+  <!-- ===== Booking Form Section ===== -->
+  <div class="container">
+    <h1>Book a Service</h1>
+
+    <form id="booking-form">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" required />
+
+      <label for="service">Choose Service:</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option value="Haircut">Haircut</option>
+        <option value="Massage">Massage</option>
+        <option value="Car Wash">Car Wash</option>
+      </select>
+
+      <label for="time">Preferred Time:</label>
+      <input type="time" id="time" required />
+
+      <label for="clientPhone">Your WhatsApp Number (without +254):</label>
+      <input type="text" id="clientPhone" required />
+
+      <button type="submit">Book Now</button>
+    </form>
+
+    <div id="success-message" style="display:none;">
+      <h3>Booking Successful!</h3>
+      <p>Thank you. We’ll confirm shortly.</p>
+    </div>
+  </div>
+
+  <!-- ===== Hidden OTP Popup for Admin Access ===== -->
+  <div id="otp-popup" class="popup hidden">
+    <div class="popup-content">
+      <h3>Enter Access Code</h3>
+      <input type="text" id="otp-input" placeholder="Enter 6-digit code" maxlength="6" />
+      <div class="btn-row">
+        <button id="submit-otp">Verify</button>
+        <button id="close-popup">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

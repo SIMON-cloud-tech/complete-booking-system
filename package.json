@@ -1,0 +1,23 @@
+{
+  "name": "booking system",
+  "version": "1.0.0",
+  "description": "I want you to build the full project called chemicalclub portal sysem*.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "node-cron": "^4.2.1",
+    "node-schedule": "^2.1.1"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <!-- Google Material Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="styles.css">
+  <link  rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div class="dashboard">
+    <aside class="sidebar">
+    <button id="toggle-menu" class="hamburger">☰</button>
+ <nav class="side">
+  <ul>      
+      <li data-view="alerts"><span class="material-icons-outlined">notifications</span> Alerts</li>
+      <li data-view="bookings"><span class="material-icons-outlined">event_note</span> Bookings</li>
+      <li data-view="clients"><span class="material-icons-outlined">group</span> Clients</li>
+      <li data-view="analytics"><span class="material-icons-outlined">bar_chart</span> Analytics</li>
+      <li data-view="reminders"><span class="material-icons-outlined">alarm</span> Reminders</li>
+      <li data-view="settings"><span class="material-icons-outlined">settings</span> Settings</li>
+    </ul>
+  </ul>
+ </nav>
+    </aside>
+
+    <main class="main">
+      <section class="cards">
+        <div class="card">Alerts: <span id="alert-count">0</span></div>
+        <div class="card">Clients: <span id="client-count">0</span></div>
+        <div class="card">Bookings: <span id="booking-count">0</span></div>
+        <div class="card">Reminders: <span id="reminder-count">0</span></div>
+      </section>
+
+      <section id="display-area">
+        <!-- Dynamic content -->
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const sidebar = document.querySelector(".sidebar");
+  const toggleBtn = document.getElementById("toggle-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    sidebar.classList.toggle("active");
+  });
+});
+
+  </script>
+  <script src="toast.js"></script>
+  <script src="dashboard.js"></script>
+  <script src="settings.js"></script>
+  <script src="remind.js"></script>
+  <script src="sidebarEnhance.js"></script>
+</body>
+</html>
